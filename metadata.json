@@ -1,0 +1,8 @@
+{
+  "name": "Remix SHIA ACCREDITION",
+  "description": "Shamsul Huda Islamic Academy is a prominent educational institution located in Kuttikkattoor, Kozhikode district (Calicut), Kerala. Established in 2016, it functions under the direct management and supervision of the Kuttikkattoor Muslim Jamaath Committee. \nThe academy is a branch institute officially affiliated with Darul Huda Islamic University (DHIU) based in Chemmad. It follows the integrated DHIU curriculum, which uniquely combines intensive Islamic theological studies with modern formal education and moral character building. ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
